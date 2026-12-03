@@ -7,4 +7,4 @@ tags={
 	"Fixes"
 }
 name="Improved Imperial Federation"
-supported_version="1.19.5"
+supported_version="1.20.*"
