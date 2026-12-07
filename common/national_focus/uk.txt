@@ -1789,13 +1789,6 @@ focus_tree = {
 		icon = GFX_goal_generic_national_unity
 		x = 28
 		y = 0
-		offset = {
-			x = -2
-			y = 0
-			trigger = {
-				NOT = { has_dlc = "Man the Guns" }
-			}
-		}
 		cost = 10
 		ai_will_do = {
 			factor = 1
@@ -1821,13 +1814,6 @@ focus_tree = {
 		icon = GFX_goal_generic_position_armies
 		x = -2
 		y = 1
-		offset = {
-			x = 2
-			y = 0
-			trigger = {
-				NOT = { has_dlc = "Man the Guns" }
-			}
-		}
 		relative_position_id = uk_empire_focus
 		cost = 10
 
@@ -2149,6 +2135,9 @@ focus_tree = {
 								is_in_faction_with = ITA
 								ITA = { has_government = fascism }
 							}
+							GRE = { 
+								has_country_flag = GRE_britain_rebuffed
+							}
 						}
 					}
 				}
@@ -2437,10 +2426,6 @@ focus_tree = {
 	focus = {
 		id = ENG_revisit_colonial_policy
 		mutually_exclusive = { focus = uk_empire_focus }
-
-		allow_branch = {
-			has_dlc = "Man the Guns"
-		}
 
 		available = { 
 			is_subject = no
@@ -3087,9 +3072,9 @@ focus_tree = {
 		available = { 
 			is_subject = no
 			OR = {
-			has_full_control_of_state = 116
-			has_full_control_of_state = 183
-		}
+				has_full_control_of_state = 116
+				has_full_control_of_state = 183
+			}
 		}
 		bypass = {
 			NOT = {
@@ -3179,22 +3164,22 @@ focus_tree = {
 		available = { 
 			is_subject = no
 			OR = {
-			has_full_control_of_state = 767
-			has_full_control_of_state = 551
-			has_full_control_of_state = 549
-			has_full_control_of_state = 269
-			has_full_control_of_state = 548
-			has_full_control_of_state = 547
-			has_full_control_of_state = 546
-			has_full_control_of_state = 771
-			has_full_control_of_state = 770
-			has_full_control_of_state = 545
-			has_full_control_of_state = 542
-			has_full_control_of_state = 558
-			has_full_control_of_state = 274
-			has_full_control_of_state = 700
-			has_full_control_of_state = 701
-		}
+				has_full_control_of_state = 767
+				has_full_control_of_state = 551
+				has_full_control_of_state = 549
+				has_full_control_of_state = 269
+				has_full_control_of_state = 548
+				has_full_control_of_state = 547
+				has_full_control_of_state = 546
+				has_full_control_of_state = 771
+				has_full_control_of_state = 770
+				has_full_control_of_state = 545
+				has_full_control_of_state = 542
+				has_full_control_of_state = 558
+				has_full_control_of_state = 274
+				has_full_control_of_state = 700
+				has_full_control_of_state = 701
+			}
 		}
 
 		bypass = {
@@ -3215,7 +3200,7 @@ focus_tree = {
 					owns_state = 274
 					owns_state = 700
 					owns_state = 701
-		}
+				}
 			}
 		}
 
@@ -3870,15 +3855,15 @@ focus_tree = {
 		available = { 
 			is_subject = no
 			OR = {
-			has_full_control_of_state = 311
-			has_full_control_of_state = 690
-			has_full_control_of_state = 693
-			has_full_control_of_state = 689
-			has_full_control_of_state = 691
-			has_full_control_of_state = 692
-			has_full_control_of_state = 308
-			has_full_control_of_state = 687
-		}
+				has_full_control_of_state = 311
+				has_full_control_of_state = 690
+				has_full_control_of_state = 693
+				has_full_control_of_state = 689
+				has_full_control_of_state = 691
+				has_full_control_of_state = 692
+				has_full_control_of_state = 308
+				has_full_control_of_state = 687
+			}
 		}
 		bypass = {
 			NOT = {
@@ -4088,27 +4073,27 @@ focus_tree = {
 		available = { 
 			is_subject = no
 			OR = {
-			has_full_control_of_state = 422
-			has_full_control_of_state = 281
-			has_full_control_of_state = 636
-			has_full_control_of_state = 643
-			has_full_control_of_state = 639
-			has_full_control_of_state = 725
-			has_full_control_of_state = 711
-			has_full_control_of_state = 712
-			OR = {
-				RAJ = {
-					is_subject_of = ENG
-					has_full_control_of_state = 640
-					has_full_control_of_state = 288
-				}
-				RAJ = { NOT = { is_subject_of = ENG } }
-				ENG = {
-					has_full_control_of_state = 640
-					has_full_control_of_state = 288
+				has_full_control_of_state = 422
+				has_full_control_of_state = 281
+				has_full_control_of_state = 636
+				has_full_control_of_state = 643
+				has_full_control_of_state = 639
+				has_full_control_of_state = 725
+				has_full_control_of_state = 711
+				has_full_control_of_state = 712
+				OR = {
+					RAJ = {
+						is_subject_of = ENG
+						has_full_control_of_state = 640
+						has_full_control_of_state = 288
+					}
+					RAJ = { NOT = { is_subject_of = ENG } }
+					ENG = {
+						has_full_control_of_state = 640
+						has_full_control_of_state = 288
+					}
 				}
 			}
-		}
 		}
 		bypass = {
 			NOT = {
@@ -4126,7 +4111,7 @@ focus_tree = {
 							is_subject_of = ENG
 							owns_state = 640
 							owns_state = 288
-		}
+						}
 						RAJ = { is_subject = no }
 						ENG = {
 							owns_state = 640
@@ -4272,6 +4257,76 @@ focus_tree = {
 			}
 			if = {
 				limit = {
+					AST = {
+						has_full_control_of_state = 523
+						has_full_control_of_state = 737
+						has_full_control_of_state = 634
+						is_subject = yes
+					}
+				}
+				AST = { release = PNG release = SOL }
+				if = {
+					limit = {
+						has_dlc = "Together for Victory"
+					}
+					set_autonomy = { target = PNG autonomy_state = autonomy_dominion }
+				}
+				else = {
+					puppet = PNG
+				}
+				if = {
+					limit = {
+						has_dlc = "Together for Victory"
+					}
+					set_autonomy = { target = SOL autonomy_state = autonomy_dominion }
+				}
+				else = {
+					puppet = SOL
+				}
+				hidden_effect = {
+					every_other_country = {
+						limit = {
+							has_war_with = ENG
+						}
+						PNG = {
+							add_to_war = { targeted_alliance = ENG enemy = PREV hostility_reason = asked_to_join }
+						}
+						SOL = {
+							add_to_war = { targeted_alliance = ENG enemy = PREV hostility_reason = asked_to_join }
+						}
+					}
+				}
+			}
+			if = {
+				limit = {
+					NZL = {
+						has_full_control_of_state = 726
+						is_subject = yes
+					}
+				}
+				NZL = { release = SAM }
+				if = {
+					limit = {
+						has_dlc = "Together for Victory"
+					}
+					set_autonomy = { target = SAM autonomy_state = autonomy_dominion }
+				}
+				else = {
+					puppet = SAM
+				}
+				hidden_effect = {
+					every_other_country = {
+						limit = {
+							has_war_with = ENG
+						}
+						SAM = {
+							add_to_war = { targeted_alliance = ENG enemy = PREV hostility_reason = asked_to_join }
+						}
+					}
+				}
+			}
+			if = {
+				limit = {
 					has_dlc = "Together for Victory"
 					MAL = {
 						is_subject_of = ENG
@@ -4295,10 +4350,171 @@ focus_tree = {
 	}
 
 	focus = {
+		id = ENG_commonwealth
+		prerequisite = { focus = ENG_self_government_for_africa }
+		prerequisite = { focus = ENG_self_government_for_asia }
+		prerequisite = { focus = ENG_towards_indian_independence }
+		mutually_exclusive = { focus = ENG_decolonization }
+		available = { 
+			is_subject = no
+		}
+		bypass = {
+			num_subjects < 1
+		}
+
+		continue_if_invalid = yes
+
+		icon = GFX_focus_generic_support_the_left_right
+		x = 1
+		y = 1
+		relative_position_id = ENG_self_government_for_africa
+		cost = 10
+		ai_will_do = {
+			factor = 1
+		}	
+		search_filters = {FOCUS_FILTER_POLITICAL FOCUS_FILTER_MANPOWER FOCUS_FILTER_STABILITY}
+		completion_reward = {
+			set_global_flag = ENG_decolonized
+			add_political_power = -100
+			every_other_country = {
+				limit = {
+					is_subject_of = ENG
+					has_idea = ENG_guided_by_britain_2
+				}
+				remove_ideas = ENG_guided_by_britain_2
+				if = {
+					limit = {
+						NOT = { has_country_flag = ENG_remain_as_puppet }
+					}
+					ROOT = { set_autonomy = { target = PREV autonomy_state = autonomy_free } }
+					add_opinion_modifier = { target = ENG modifier = commonwealth_trade }
+					add_ai_strategy = {
+					 	type = alliance
+						id = "ENG"
+						value = 200
+					}
+					if = {
+						limit = {
+							original_tag = CAN
+						}
+						drop_cosmetic_tag = yes
+					}
+				}
+			}
+			every_other_country = {
+				limit = {
+					is_subject_of = ENG
+					has_idea = ENG_guided_by_britain_raj_2
+				}
+				remove_ideas = ENG_guided_by_britain_raj_2
+				if = {
+					limit = {
+						NOT = { has_country_flag = ENG_remain_as_puppet }
+					}
+					ROOT = { set_autonomy = { target = PREV autonomy_state = autonomy_free } }
+					add_opinion_modifier = { target = ENG modifier = commonwealth_trade }
+					add_ai_strategy = {
+					 	type = alliance
+						id = "ENG"
+						value = 200
+					}
+				}
+				hidden_effect = {
+					if = {
+						limit = {
+							has_dlc = "Together for Victory"
+							ENG = { has_completed_focus = ENG_the_three_nation_solution }
+							OR = {
+								has_idea = RAJ_marginalized_muslim_community
+								has_idea = RAJ_marginalized_muslim_community_angry
+							}
+						}
+						remove_ideas = RAJ_marginalized_muslim_community
+						remove_ideas = RAJ_marginalized_muslim_community_angry
+						add_ideas = RAJ_marginalized_muslim_community_happy
+					}
+				}
+			}
+			every_other_country = {
+				limit = {
+					is_subject_of = ENG
+					NOT = {
+						OR = {
+							tag = CAN
+							tag = SAF
+							tag = RAJ
+							tag = AST
+							tag = NZL
+							tag = MAL
+						}
+					}
+					OR = {
+						has_government = ROOT
+						has_government = neutrality
+					}
+				}
+				ROOT = {
+					set_autonomy = { target = PREV autonomy_state = autonomy_free }
+				}
+				add_opinion_modifier = { target = ENG modifier = commonwealth_trade }
+				add_ai_strategy = {
+						type = alliance
+					id = "ENG"
+					value = 200
+				}
+			}
+			every_other_country = {
+				limit = {
+					is_subject_of = ENG
+					NOT = {
+						OR = {
+							tag = CAN
+							tag = SAF
+							tag = RAJ
+							tag = AST
+							tag = NZL
+							tag = MAL
+						}
+					}
+					NOT = {
+						OR = {
+							has_government = ROOT
+							has_government = neutrality
+						}
+					}
+				}
+				ROOT = {
+					set_autonomy = { target = PREV autonomy_state = autonomy_free }
+				}
+				add_opinion_modifier = { target = ENG modifier = commonwealth_trade }
+				add_ai_strategy = {
+				 	type = alliance
+					id = "ENG"
+					value = 200
+				}
+			}
+			if = {
+				limit = {
+					NOT = { is_in_faction_with = CAN }
+					NOT = { is_in_faction_with = SAF }
+					NOT = { is_in_faction_with = RAJ }
+					NOT = { is_in_faction_with = AST }
+					NOT = { is_in_faction_with = NZL }
+				}
+				remove_from_tech_sharing_group = commonwealth_research
+			}
+			clr_country_flag = ENG_switched_to_communism_civil_war_flag
+			custom_effect_tooltip = ENG_concessions_to_the_trade_unions_tt_2
+			hidden_effect = { news_event = { id = mtg_news.15 days = 1 } }
+		}
+	}
+
+	focus = {
 		id = ENG_decolonization
 		prerequisite = { focus = ENG_self_government_for_africa }
 		prerequisite = { focus = ENG_self_government_for_asia }
 		prerequisite = { focus = ENG_towards_indian_independence }
+		mutually_exclusive = { focus = ENG_commonwealth }
 		available = { 
 			is_subject = no
 		}
@@ -4309,7 +4525,7 @@ focus_tree = {
 		continue_if_invalid = yes
 
 		icon = GFX_focus_eng_decolonization
-		x = 0
+		x = -1
 		y = 1
 		relative_position_id = ENG_self_government_for_africa
 		cost = 10
@@ -5649,13 +5865,6 @@ focus_tree = {
 		icon = GFX_goal_generic_improve_relations
 		x = -1
 		y = 1
-		offset = {
-			x = 1
-			y = 0
-			trigger = {
-				NOT = { has_dlc = "Man the Guns" }
-			}
-		}
 		relative_position_id = uk_india_focus
 		cost = 10
 
@@ -6326,10 +6535,6 @@ focus_tree = {
 		prerequisite = { focus = uk_india_focus }
 		mutually_exclusive = { focus = uk_free_india_focus }
 
-		allow_branch = {
-			has_dlc = "Man the Guns"
-		}
-
 		available = { 	
 			RAJ = {
 				is_subject_of = ENG
@@ -6365,10 +6570,6 @@ focus_tree = {
 		prerequisite = { focus = uk_canada_focus }
 		prerequisite = { focus = uk_new_zealand_focus }
 		prerequisite = { focus = uk_south_africa_focus }
-
-		allow_branch = {
-			has_dlc = "Man the Guns"
-		}
 
 		available = {
 			CAN = {
@@ -6508,6 +6709,11 @@ focus_tree = {
 						AND = {
 							is_subject_of = ENG
 							tag = NZL
+						}
+						AND = {
+							is_subject_of = ENG
+							tag = USA
+							has_cosmetic_tag = USA_wallis_simpson
 						}
 					}
 				}
@@ -6961,6 +7167,7 @@ focus_tree = {
 					}
 				}
 				set_cosmetic_tag = ENG_imperial_federation_unified
+				set_country_flag = imperial_federation
 				news_event = { id = mtg_news.8 days = 1 }
 			}
 			if = {
@@ -6970,94 +7177,110 @@ focus_tree = {
 					}
 				}
 				set_cosmetic_tag = ENG_imperial_federation_india_unified
+				set_country_flag = imperial_federation_india
 				news_event = { id = mtg_news.9 days = 1 }
 			}
-			CAN = {
+
+			every_country_with_original_tag = {
+				original_tag_to_check = CAN
 				every_unit_leader = {
 					set_nationality = ENG
-				}
-			}
-			annex_country = {
-			    target = CAN
-			    transfer_troops = yes
-			}
-			every_state = {
-				limit = {
-					is_core_of = CAN
-				}
-				add_core_of = ENG
-			}
-			SAF = {
-				every_unit_leader = {
-					set_nationality = ENG
-				}
-			}
-			annex_country = {
-			    target = SAF
-			    transfer_troops = yes
-			}
-			if = {
-				limit = {
-					SAF = { has_completed_focus = SAF_police_windhoek }
 				}
 				every_state = {
 					limit = {
-						is_core_of = SAF
+						is_core_of = PREV
+					}
+					add_core_of = ENG
+				}
+				ENG = { annex_country = { target = PREV transfer_troops = yes } }
+			}
+
+			every_country_with_original_tag = {
+				original_tag_to_check = SAF
+				every_unit_leader = {
+					set_nationality = ENG
+				}
+				every_state = {
+					limit = {
+						is_core_of = PREV
 						NOT = { state = 275 }
 					}
 					add_core_of = ENG
 				}
+				ENG = { annex_country = { target = PREV transfer_troops = yes } }
 			}
+
 			if = {
 				limit = {
 					RAJ = { has_country_flag = ENG_accepted_federation }
 				}
-				RAJ = {
+				every_country_with_original_tag = {
+					original_tag_to_check = RAJ
 					every_unit_leader = {
 						set_nationality = ENG
 					}
+					ENG = { annex_country = { target = PREV transfer_troops = yes } }
+					every_state = {
+						limit = {
+							is_core_of = RAJ
+							is_owned_and_controlled_by = ENG
+						}
+						add_compliance = 70
+						add_resistance_target = {
+							occupier = ENG
+							occupied = RAJ
+							amount = -50
+						}				
+					}
 				}
-				annex_country = {
-				    target = RAJ
-				    transfer_troops = yes
+			}
+
+			every_country_with_original_tag = {
+				original_tag_to_check = AST
+				every_unit_leader = {
+					set_nationality = ENG
 				}
 				every_state = {
 					limit = {
-						is_core_of = RAJ
+						is_core_of = PREV
 					}
 					add_core_of = ENG
 				}
+				ENG = { annex_country = { target = PREV transfer_troops = yes } }
 			}
-			AST = {
+
+			every_country_with_original_tag = {
+				original_tag_to_check = NZL
 				every_unit_leader = {
 					set_nationality = ENG
 				}
-			}
-			annex_country = {
-			    target = AST
-			    transfer_troops = yes
-			}
-			every_state = {
-				limit = {
-					is_core_of = AST
+				every_state = {
+					limit = {
+						is_core_of = PREV
+					}
+					add_core_of = ENG
 				}
-				add_core_of = ENG
+				ENG = { annex_country = { target = PREV transfer_troops = yes } }
 			}
-			NZL = {
+
+			random_other_country = {
+				limit = {
+					original_tag = USA
+					is_subject_of = ENG
+					has_cosmetic_tag = USA_wallis_simpson
+				}
 				every_unit_leader = {
 					set_nationality = ENG
 				}
-			}
-			annex_country = {
-			    target = NZL
-			    transfer_troops = yes
-			}
-			every_state = {
-				limit = {
-					is_core_of = NZL
+				every_state = {
+					limit = {
+						is_core_of = PREV
+					}
+					add_core_of = ENG
 				}
-				add_core_of = ENG
+				ENG = { annex_country = { target = PREV transfer_troops = yes } }
 			}
+
 			MAL = {
 				every_unit_leader = {
 					set_nationality = ENG
@@ -7070,131 +7293,237 @@ focus_tree = {
 			every_state = {
 				limit = {
 					is_core_of = MAL
+					is_owned_and_controlled_by = ENG
 				}
 				add_compliance = 70
-				add_state_modifier = {
-					modifier = {
-						local_non_core_manpower = 0.50
-					}
-				}
 			}
-			if = {
-				limit = {
-					JAP = { is_subject_of = ROOT }
-				}
-				JAP = {
-					every_unit_leader = {
-						set_nationality = ENG
-					}
-				}
-				annex_country = {
-				    target = JAP
-				    transfer_troops = yes
-				}
-				every_state = {
-					limit = {
-						is_core_of = JAP
-					}
-					add_compliance = 45
-					add_state_modifier = {
-						modifier = {
-							local_non_core_manpower = 0.50
-						}
-					}
-				}
+		}
+	}
+	focus = {
+		id = ENG_autonomy_mediterranean_middle_east
+		prerequisite = { focus = ENG_imperial_federation }
+		search_filters = {FOCUS_FILTER_POLITICAL FOCUS_FILTER_MANPOWER}	
+		available = {
+			is_subject = no
+			OR = {
+				has_full_control_of_state = 116
+				has_full_control_of_state = 183
+				has_full_control_of_state = 454
+				has_full_control_of_state = 455
+				has_full_control_of_state = 453
+				has_full_control_of_state = 452
+				has_full_control_of_state = 447
+				has_full_control_of_state = 446
+				has_full_control_of_state = 457
+				has_full_control_of_state = 456
+				has_full_control_of_state = 656
+				has_full_control_of_state = 765
+				has_full_control_of_state = 658
 			}
-			if = {
-				limit = {
-					ITA = { is_subject_of = ROOT }
-				}
-				ITA = {
-					every_unit_leader = {
-						set_nationality = ENG
-					}
-				}
-				annex_country = {
-				    target = ITA
-				    transfer_troops = yes
-				}
-				every_state = {
-					limit = {
-						is_core_of = ITA
-					}
-					add_compliance = 45
-					add_state_modifier = {
-						modifier = {
-							local_non_core_manpower = 0.50
-						}
-					}
-				}
-			}
-			if = {
-				limit = {
-					SOV = { is_subject_of = ROOT }
-				}
-				SOV = {
-					every_unit_leader = {
-						set_nationality = ENG
-					}
-				}
-				annex_country = {
-				    target = SOV
-				    transfer_troops = yes
-				}
-				every_state = {
-					limit = {
-						is_core_of = SOV
-					}
-					add_compliance = 45
-					add_state_modifier = {
-						modifier = {
-							local_non_core_manpower = 0.50
-						}
-					}
-				}
-			}
-			if = {
-				limit = {
-					MEX = { is_subject_of = ROOT }
-				}
-				MEX = {
-					every_unit_leader = {
-						set_nationality = ENG
-					}
-				}
-				annex_country = {
-				    target = MEX
-				    transfer_troops = yes
-				}
-				every_state = {
-					limit = {
-						is_core_of = MEX
-					}
-					add_compliance = 70
-					add_state_modifier = {
-						modifier = {
-							local_non_core_manpower = 0.50
-						}
-					}
-				}
-			}
+		}
+		icon = GFX_focus_generic_self_management
+		x = 0
+		y = 1
+		relative_position_id = ENG_imperial_federation
+		cost = 5
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_manpower = 10000
 			hidden_effect = {
-				if = {
-					limit = {
-						361 = {
-							CONTROLLER = {
-								original_tag = CAN
-								is_subject_of = ENG
+				set_temp_variable = { country_to_initiate = ISR }
+				ENG_instantiate_imperial_collaboration_government = yes
+			}
+			every_occupied_country = {
+				limit = {
+					OR = {
+						capital_scope = {
+							OR = {
+								is_on_continent = middle_east
+								is_core_of = EGY
+								is_core_of = LBA
+								is_core_of = ALG
+								is_core_of = TUN
 							}
+							NOT = { is_core_of = ENG }
 						}
-						USA = { exists = no }
+						original_tag = MLT
+						original_tag = CYP
+						original_tag = UAE
 					}
-					every_state = {
-						limit = {
-							is_core_of = USA
+				}
+				ENG = {
+					set_temp_variable = { country_to_initiate = PREV }
+					ENG_instantiate_imperial_collaboration_government = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = ENG_autonomy_africa
+		prerequisite = { focus = ENG_autonomy_mediterranean_middle_east }
+		search_filters = {FOCUS_FILTER_POLITICAL FOCUS_FILTER_MANPOWER}	
+		available = {
+			is_subject = no
+			OR = {
+				has_full_control_of_state = 767
+				has_full_control_of_state = 551
+				has_full_control_of_state = 549
+				has_full_control_of_state = 269
+				has_full_control_of_state = 548
+				has_full_control_of_state = 547
+				has_full_control_of_state = 546
+				has_full_control_of_state = 771
+				has_full_control_of_state = 770
+				has_full_control_of_state = 545
+				has_full_control_of_state = 542
+				has_full_control_of_state = 558
+				has_full_control_of_state = 274
+				has_full_control_of_state = 700
+				has_full_control_of_state = 701
+			}
+		}
+		icon = GFX_focus_generic_self_management
+		x = 0
+		y = 2
+		relative_position_id = ENG_autonomy_mediterranean_middle_east
+		cost = 5
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_manpower = 10000
+			every_occupied_country = {
+				limit = {
+					capital_scope = {
+						is_on_continent = africa
+						NOT = {
+							OR = {
+								is_core_of = EGY
+								is_core_of = LBA
+								is_core_of = ALG
+								is_core_of = TUN
+							}
+							is_core_of = ENG
 						}
-						add_core_of = ENG
 					}
+				}
+				ENG = {
+					set_temp_variable = { country_to_initiate = PREV }
+					ENG_instantiate_imperial_collaboration_government = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = ENG_autonomy_america
+		prerequisite = { focus = ENG_autonomy_mediterranean_middle_east }
+		search_filters = {FOCUS_FILTER_POLITICAL FOCUS_FILTER_MANPOWER}	
+		available = {
+			is_subject = no
+			OR = {
+				has_full_control_of_state = 311
+				has_full_control_of_state = 690
+				has_full_control_of_state = 693
+				has_full_control_of_state = 689
+				has_full_control_of_state = 691
+				has_full_control_of_state = 692
+				has_full_control_of_state = 308
+				has_full_control_of_state = 687
+			}
+		}
+		icon = GFX_focus_generic_self_management
+		x = -2
+		y = 1
+		relative_position_id = ENG_autonomy_mediterranean_middle_east
+		cost = 5
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_manpower = 10000
+			add_state_core = 696
+			every_occupied_country = {
+				limit = {
+					capital_scope = {
+						OR = {
+							is_on_continent = south_america
+							is_on_continent = north_america
+						}
+						NOT = { is_core_of = ENG }
+					}
+					NOT = { tag = UAE }
+				}
+				ENG = {
+					set_temp_variable = { country_to_initiate = PREV }
+					ENG_instantiate_imperial_collaboration_government = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = ENG_autonomy_asia
+		prerequisite = { focus = ENG_autonomy_mediterranean_middle_east }
+		search_filters = {FOCUS_FILTER_POLITICAL FOCUS_FILTER_MANPOWER}	
+		available = {
+			OR = {
+				has_full_control_of_state = 422
+				has_full_control_of_state = 281
+				has_full_control_of_state = 636
+				has_full_control_of_state = 643
+				has_full_control_of_state = 639
+				has_full_control_of_state = 725
+				has_full_control_of_state = 711
+				has_full_control_of_state = 712
+				OR = {
+					RAJ = {
+						is_subject_of = ENG
+						has_full_control_of_state = 640
+						has_full_control_of_state = 288
+					}
+					RAJ = { NOT = { is_subject_of = ENG } }
+					ENG = {
+						has_full_control_of_state = 640
+						has_full_control_of_state = 288
+					}
+				}
+			}
+		}
+		icon = GFX_focus_generic_self_management
+		x = 2
+		y = 1
+		relative_position_id = ENG_autonomy_mediterranean_middle_east
+		cost = 5
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_manpower = 10000
+			hidden_effect = {	
+				MLD = {
+					add_state_core = 709
+					add_state_core = 706
+					add_state_core = 707
+					add_state_core = 710
+				}
+			}
+			every_occupied_country = {
+				limit = {
+					capital_scope = {
+						OR = {
+							is_on_continent = asia
+							is_on_continent = australia
+						}
+						NOT = { is_core_of = ENG }
+						NOT = { is_core_of = RAJ }
+						NOT = { is_core_of = PAK }
+					}
+				}
+				ENG = {
+					set_temp_variable = { country_to_initiate = PREV }
+					ENG_instantiate_imperial_collaboration_government = yes
 				}
 			}
 		}
@@ -7220,13 +7549,6 @@ focus_tree = {
 
 		x = 14
 		y = 0
-		offset = {
-			x = -7
-			y = 0
-			trigger = {
-				NOT = { has_dlc = "Man the Guns" }
-			}
-		}
 		relative_position_id = ENG_revisit_colonial_policy
 		cost = 5
 		ai_will_do = {
@@ -7251,10 +7573,6 @@ focus_tree = {
 		id = ENG_global_defense
 		prerequisite = { focus = ENG_steady_as_she_goes }
 		mutually_exclusive = { focus = ENG_home_defence }
-
-		allow_branch = {
-			has_dlc = "Man the Guns"
-		}
 
 		available = {
 
@@ -7868,13 +8186,6 @@ focus_tree = {
 		icon = GFX_focus_generic_home_defense
 		x = 5
 		y = 1
-		offset = {
-			x = -5
-			y = 0
-			trigger = {
-				NOT = { has_dlc = "Man the Guns" }
-			}
-		}
 		relative_position_id = ENG_steady_as_she_goes
 		cost = 10
 		ai_will_do = {
@@ -7967,13 +8278,6 @@ focus_tree = {
 		icon = GFX_goal_generic_occupy_states_ongoing_war
 		x = -6
 		y = 1
-		offset = {
-			x = 1
-			y = 0
-			trigger = {
-				NOT = { has_dlc = "Man the Guns" }
-			}
-		}
 		relative_position_id = ENG_home_defence
 		cost = 10
 		ai_will_do = {
@@ -8098,13 +8402,6 @@ focus_tree = {
 		icon = GFX_goal_generic_construct_military
 		x = 4
 		y = 1
-		offset = {
-			x = 1
-			y = 0
-			trigger = {
-				NOT = { has_dlc = "Man the Guns" }
-			}
-		}
 		relative_position_id = ENG_home_defence
 		cost = 10
 		ai_will_do = {
@@ -8238,13 +8535,7 @@ focus_tree = {
 		icon = GFX_goal_generic_position_armies
 		x = -3
 		y = 1
-		offset = {
-			x = 1
-			y = 0
-			trigger = {
-				NOT = { has_dlc = "Man the Guns" }
-			}
-		}
+
 		relative_position_id = ENG_home_defence
 		cost = 10
 		ai_will_do = {
@@ -8400,13 +8691,6 @@ focus_tree = {
 
 		x = -1
 		y = 1
-		offset = {
-			x = 1
-			y = 0
-			trigger = {
-				NOT = { has_dlc = "Man the Guns" }
-			}
-		}
 		relative_position_id = ENG_home_defence
 		cost = 10
 		ai_will_do = {
@@ -8444,13 +8728,6 @@ focus_tree = {
 		icon = GFX_goal_generic_position_armies
 		x = 1
 		y = 1
-		offset = {
-			x = 1
-			y = 0
-			trigger = {
-				NOT = { has_dlc = "Man the Guns" }
-			}
-		}
 		relative_position_id = ENG_home_defence
 		cost = 10
 		ai_will_do = {
@@ -8547,10 +8824,6 @@ focus_tree = {
 	focus = {
 		id = ENG_a_change_in_course
 		mutually_exclusive = { focus = ENG_steady_as_she_goes }
-
-		allow_branch = {
-			has_dlc = "Man the Guns"
-		}
 
 		available = {
 
@@ -11086,7 +11359,6 @@ focus_tree = {
 	focus = {
 		id = ENG_tackle_fascism
 		prerequisite = { focus = ENG_follow_moscow }
-		mutually_exclusive = { focus = ENG_tackle_capitalism }
 		available = {
 			is_subject = no
 			OR = {
@@ -11171,7 +11443,6 @@ focus_tree = {
 	focus = {
 		id = ENG_tackle_capitalism
 		prerequisite = { focus = ENG_follow_moscow }
-		mutually_exclusive = { focus = ENG_tackle_fascism }
 		available = {
 			is_subject = no
 			country_exists = USA

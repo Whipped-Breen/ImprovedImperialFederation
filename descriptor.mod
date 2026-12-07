@@ -1,8 +1,9 @@
-version="1.9"
+version="1.11.3"
 tags={
-	"Fixes"
-	"Events"
+	"Alternative History"
+	"Military"
+	"National Focuses"
+	"Gameplay"
 }
-name="Fixed Imperial Events"
-supported_version="1.9.3"
-remote_file_id="2179531384"
+name="Extended British Focus Tree"
+supported_version="1.11.3"
