@@ -1,10 +1,8 @@
-version="1.19.5"
+version="1.9"
 tags={
-	"Alternative History"
-	"Gameplay"
-	"Map"
-	"National Focuses"
 	"Fixes"
+	"Events"
 }
-name="Improved Imperial Federation"
-supported_version="1.20.*"
+name="Fixed Imperial Events"
+supported_version="1.9.3"
+remote_file_id="2179531384"
